@@ -1,4 +1,4 @@
 # Wiki Navigation
 
-- [Home](Home.md)
-- [Documentation](Documentation.md)
+- [Home](Home)
+- [Documentation](Documentation)
