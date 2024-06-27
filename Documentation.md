@@ -500,7 +500,7 @@ Hooks are functions executed at different stages of data generation. Use the @ho
 from pistol_magazine.hooks.hooks import hook
 
 @hook('pre_generate', order=1, hook_set='SET1')
-def pre_generate_first_hook(data):
+def pre_generate_first_hook():
     print("Start Mocking User Data")
 
 @hook('after_generate', order=1, hook_set="SET1")
