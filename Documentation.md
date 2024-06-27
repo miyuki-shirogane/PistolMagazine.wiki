@@ -52,6 +52,7 @@ Returns the appropriate Str class instance based on the input string value. If v
 - address
 - email
 - text
+
 The usage of these types is similar to their usage in fake.
 
 ### Example
