@@ -1,8 +1,8 @@
-# What's Pistol Magazine?
+# What's **PistolMagazine**?
 
 ---
 
-Pistol Magazine is a flexible and extensible tool for generating realistic data, suitable for testing, creating sample data for demonstrations, and populating databases. It offers various ways to customize and extend the data generation process to meet different needs.
+**PistolMagazine** is a flexible and extensible tool for generating realistic data, suitable for testing, creating sample data for demonstrations, and populating databases. It offers various ways to customize and extend the data generation process to meet different needs.
 
 Key Features✨:
 - Highly Extensible: Easily extend Pistol Magazine by defining custom data providers and hooks, allowing you to generate data sets tailored to your specific requirements.
@@ -11,7 +11,7 @@ Key Features✨:
 - Diverse Data Models: Construct complex data models using classes like Dict, List, and Timestamp, enabling you to represent and generate a wide range of data structures.
 - Multiple Export Options: Support for exporting generated data in CSV, JSON, and XML formats, or directly importing it into a database to meet various usage needs.
 
-Pistol Magazine, with its flexible architecture and diverse functionality, helps developers, testers, and data scientists generate the mock data they need.
+**PistolMagazine**, with its flexible architecture and diverse functionality, helps developers, testers, and data scientists generate the mock data they need.
 
 ---
 
