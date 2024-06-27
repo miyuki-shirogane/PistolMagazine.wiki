@@ -76,6 +76,7 @@ print(s.mock())  # This will return a StrInt instance, e.g. 8907407153424553311
 
 
 ## Int Class
+
 The Int class is used to generate random integers. You can specify the number of bytes and whether the integer is unsigned.
 
 ### Initialization Method
@@ -96,6 +97,7 @@ mock()
 Returns a random integer within the specified range.
 
 ### UInt and Int Subclasses
+
 These subclasses are used to generate integers of specific byte sizes, either unsigned or signed.
 
 - UInt8: Generates an 8-bit unsigned integer
@@ -165,6 +167,7 @@ print(i32.mock())
 ```
 
 ## Float Class
+
 The Float class is used to generate random floating-point numbers. You can specify the maximum number of digits to the left and right of the decimal point, and whether the number is unsigned.
 
 ### Initialization Method
@@ -211,6 +214,7 @@ print(f.get_datatype())  # Output: "Float"
 ```
 
 ## Bool Class
+
 The Bool class is used to generate random boolean values. It can also check if a given value is of boolean type.
 
 ### mock Method
@@ -244,6 +248,7 @@ print(Bool.match(1))     # Output: False
 ```
 
 ## Datetime Class
+
 The Datetime class is used to generate random dates and times. You can specify the date format and time delta.
 
 ### Initialization Method
@@ -301,6 +306,7 @@ print(dt.get_datatype())  # Output: "Datetime_%Y-%m-%d %H:%M:%S"
 ```
 
 ## Timestamp Class
+
 The Timestamp class is used to generate random timestamps with specified precision and time delta.
 
 ### Initialization Method
@@ -356,6 +362,7 @@ print(ts.get_datatype())  # Output: "Timestamp_13"
 ```
 
 ## List Class
+
 The List class is used to generate random lists containing different types of field objects.
 
 ### Initialization Method
@@ -410,6 +417,7 @@ print(lst.get_datatype())  # Output: ["Str", "Int", "Float"]
 ```
 
 ## Dict Class
+
 The Dict class is used to generate random dictionaries containing different types of field objects.
 
 ### Initialization Method
@@ -470,6 +478,7 @@ print(d.get_datatype())  # Output: {"a": "Int", "b": "Str", "c": "Timestamp"}
 # Custom Providers, Hooks To Mock Data
 
 ## Provider
+
 To define custom data providers, use the @provider decorator to designate a class as a data provider. 
 Below is an example of defining a MyProvider class with a method user_status that returns either "ACTIVE" or "INACTIVE":
 
@@ -506,6 +515,7 @@ def final_generate_second_hook(data):
 ```
 
 ### Hook Function Parameters
+
 - hook_type: Type of hook ('pre_generate', 'after_generate', 'final_generate').
   - pre_generate: Executes operations before generating all data. Suitable for tasks like logging or starting external services. 
   - after_generate: Executes operations after generating each data entry but before final processing. Suitable for tasks like data validation or conditional modifications. 
@@ -514,9 +524,11 @@ def final_generate_second_hook(data):
 - hook_set: Name of the hook set to group related hooks.
 
 ## Mock
+
 Utilize the mock method provided by your custom data model class (e.g., UserInfo) to generate mock data. Customize generation options such as JSON serialization, number of entries, key generation, output format, and hook set.
 
 ### Using Custom Data Models
+
 Define a class that inherits from DataMocker, such as UserInfo, to generate structured data. Customize fields using various field types (e.g., Int, Str, Timestamp, ProviderField, Dict, List) provided by the mock data framework.
 
 Example: UserInfo Class
@@ -558,6 +570,7 @@ mock(
 - hook_set (str): Name of the hook set to use (default 'default').
 
 ### Example
+
 ```python
 from pprint import pprint
 import uuid
@@ -648,6 +661,7 @@ json_exporter.export(data, 'output.json')
 ```
 
 ### Export to XML
+
 To export data to an XML file, use the XMLExporter class:
 
 ```python
@@ -680,6 +694,7 @@ xml_exporter.export(data_xml, 'output.xml')
 ```
 
 ### Export to MySQL Database
+
 To export data to a MySQL database, use the DBExporter class:
 
 ```python
@@ -835,5 +850,3 @@ print(param.param_info())
 ```
 [{'param': 3.8797}, {'param': 3.4613}, {'param': 2.193}]
 ```
-
-
